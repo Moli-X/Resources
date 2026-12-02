@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4782
+# 规则统计: 4784
 
 HOST,0x0.st,CDN
 HOST,3dna.nationbuilder.com,CDN
@@ -1450,6 +1450,7 @@ HOST,featureflags.netlify.com,CDN
 HOST,fesdk.nexon.com,CDN
 HOST,fiddle.fastly.dev,CDN
 HOST,fiddle.jshell.net,CDN
+HOST,file-paa.zoom.us,CDN
 HOST,file.ahu.moe,CDN
 HOST,file.izanm.org,CDN
 HOST,file.zoom.us,CDN
@@ -1845,6 +1846,7 @@ HOST,img.atom.com,CDN
 HOST,img.atwiki.jp,CDN
 HOST,img.badgesize.io,CDN
 HOST,img.biguz.net,CDN
+HOST,img.cf.47news.jp,CDN
 HOST,img.clerk.com,CDN
 HOST,img.community.ui.com,CDN
 HOST,img.connatix.com,CDN

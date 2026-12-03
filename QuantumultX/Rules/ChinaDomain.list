@@ -1,5 +1,5 @@
 # 规则名称: ChinaDomain
-# 规则统计: 876
+# 规则统计: 879
 
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,ChinaDomain
 HOST,acg.tv,ChinaDomain
@@ -9,6 +9,7 @@ HOST,assets1.xboxlive.cn,ChinaDomain
 HOST,assets2.xboxlive.cn,ChinaDomain
 HOST,b23.tv,ChinaDomain
 HOST,cdnstatic.tencentcs.com,ChinaDomain
+HOST,challenges.cloudflare-cn.com,ChinaDomain
 HOST,cn.download.nvidia.com,ChinaDomain
 HOST,comet.jianguoyun.com,ChinaDomain
 HOST,config.ubnt.com,ChinaDomain
@@ -387,6 +388,7 @@ HOST-SUFFIX,gitee.com,ChinaDomain
 HOST-SUFFIX,gitee.io,ChinaDomain
 HOST-SUFFIX,godic.net,ChinaDomain
 HOST-SUFFIX,goofish.com,ChinaDomain
+HOST-SUFFIX,goproxy.cn,ChinaDomain
 HOST-SUFFIX,gorouter.info,ChinaDomain
 HOST-SUFFIX,gotokeep.com,ChinaDomain
 HOST-SUFFIX,gov.cn,ChinaDomain
@@ -688,6 +690,7 @@ HOST-SUFFIX,sankuai.com,ChinaDomain
 HOST-SUFFIX,saxyit.com,ChinaDomain
 HOST-SUFFIX,segmentfault.com,ChinaDomain
 HOST-SUFFIX,sevencdn.com,ChinaDomain
+HOST-SUFFIX,shangri-la.com,ChinaDomain
 HOST-SUFFIX,sharepoint.cn,ChinaDomain
 HOST-SUFFIX,shifen.com,ChinaDomain
 HOST-SUFFIX,shyhhema.com,ChinaDomain

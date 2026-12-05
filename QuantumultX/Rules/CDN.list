@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4786
+# 规则统计: 4789
 
 HOST,0x0.st,CDN
 HOST,3dna.nationbuilder.com,CDN
@@ -363,6 +363,7 @@ HOST,attachments.office.net,CDN
 HOST,audio.rfa.org,CDN
 HOST,aurora-customization-usw2.lithium.com,CDN
 HOST,auth.split.io,CDN
+HOST,avatar.erome.com,CDN
 HOST,avatar.freepik.com,CDN
 HOST,avatar.stefanjudis.com,CDN
 HOST,avatar.tangled.sh,CDN
@@ -2507,6 +2508,7 @@ HOST,resize.yandex.net,CDN
 HOST,resizing.flixster.com,CDN
 HOST,resource-accel.fs.com,CDN
 HOST,resource.akashic.coe.nicovideo.jp,CDN
+HOST,resource.flomoapp.com,CDN
 HOST,resource.fs.com,CDN
 HOST,resource.logitech.com,CDN
 HOST,resource.logitechg.com,CDN
@@ -2609,6 +2611,7 @@ HOST,s3media.squarespace.com,CDN
 HOST,s4.anilist.co,CDN
 HOST,s4.freebeacon.com,CDN
 HOST,s4.itho.me,CDN
+HOST,s53.erome.com,CDN
 HOST,s8.maxstream.org,CDN
 HOST,safebrowsing.brave.com,CDN
 HOST,safebrowsing.google.com,CDN

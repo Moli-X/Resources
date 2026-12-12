@@ -1,5 +1,5 @@
 # 规则名称: ProxyGFW
-# 规则统计: 7604
+# 规则统计: 7606
 
 HOST,ai.google.dev,ProxyGFW
 HOST,aistudio.google.com,ProxyGFW
@@ -977,6 +977,7 @@ HOST-SUFFIX,businessweekly.com.tw,ProxyGFW
 HOST-SUFFIX,busu.org,ProxyGFW
 HOST-SUFFIX,busytrade.com,ProxyGFW
 HOST-SUFFIX,buugaa.com,ProxyGFW
+HOST-SUFFIX,buygpt.pro,ProxyGFW
 HOST-SUFFIX,buzzhand.com,ProxyGFW
 HOST-SUFFIX,buzzhand.net,ProxyGFW
 HOST-SUFFIX,buzzorange.com,ProxyGFW
@@ -1380,6 +1381,7 @@ HOST-SUFFIX,codeshare.io,ProxyGFW
 HOST-SUFFIX,codeskulptor.org,ProxyGFW
 HOST-SUFFIX,cofacts.tw,ProxyGFW
 HOST-SUFFIX,coffeemanga.to,ProxyGFW
+HOST-SUFFIX,cohere.com,ProxyGFW
 HOST-SUFFIX,coin2co.in,ProxyGFW
 HOST-SUFFIX,coinbase.com,ProxyGFW
 HOST-SUFFIX,coinbene.com,ProxyGFW

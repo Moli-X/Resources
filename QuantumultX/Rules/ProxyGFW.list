@@ -1,5 +1,5 @@
 # 规则名称: ProxyGFW
-# 规则统计: 7606
+# 规则统计: 7607
 
 HOST,ai.google.dev,ProxyGFW
 HOST,aistudio.google.com,ProxyGFW
@@ -4228,6 +4228,7 @@ HOST-SUFFIX,mo.nightlife141.com,ProxyGFW
 HOST-SUFFIX,mobatek.net,ProxyGFW
 HOST-SUFFIX,mobile01.com,ProxyGFW
 HOST-SUFFIX,mobileways.de,ProxyGFW
+HOST-SUFFIX,mobilism.org,ProxyGFW
 HOST-SUFFIX,moby.to,ProxyGFW
 HOST-SUFFIX,mobypicture.com,ProxyGFW
 HOST-SUFFIX,mod.io,ProxyGFW

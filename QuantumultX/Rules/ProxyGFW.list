@@ -1,5 +1,5 @@
 # 规则名称: ProxyGFW
-# 规则统计: 7607
+# 规则统计: 7610
 
 HOST,ai.google.dev,ProxyGFW
 HOST,aistudio.google.com,ProxyGFW
@@ -1867,6 +1867,7 @@ HOST-SUFFIX,effers.com,ProxyGFW
 HOST-SUFFIX,efksoft.com,ProxyGFW
 HOST-SUFFIX,efreenews.com,ProxyGFW
 HOST-SUFFIX,efukt.com,ProxyGFW
+HOST-SUFFIX,ehgt.org,ProxyGFW
 HOST-SUFFIX,eic-av.com,ProxyGFW
 HOST-SUFFIX,eireinikotaerukai.com,ProxyGFW
 HOST-SUFFIX,eisbb.com,ProxyGFW
@@ -3516,6 +3517,7 @@ HOST-SUFFIX,itemfix.com,ProxyGFW
 HOST-SUFFIX,ithome.com.tw,ProxyGFW
 HOST-SUFFIX,itiger.com,ProxyGFW
 HOST-SUFFIX,itigerup.com,ProxyGFW
+HOST-SUFFIX,itsacg.com,ProxyGFW
 HOST-SUFFIX,itsaol.com,ProxyGFW
 HOST-SUFFIX,itshidden.com,ProxyGFW
 HOST-SUFFIX,itsky.it,ProxyGFW
@@ -4523,6 +4525,7 @@ HOST-SUFFIX,nftstorage.link,ProxyGFW
 HOST-SUFFIX,ng.mil,ProxyGFW
 HOST-SUFFIX,nga.mil,ProxyGFW
 HOST-SUFFIX,ngensis.com,ProxyGFW
+HOST-SUFFIX,nhentai.com,ProxyGFW
 HOST-SUFFIX,nhentai.net,ProxyGFW
 HOST-SUFFIX,nhk-ondemand.jp,ProxyGFW
 HOST-SUFFIX,nhncorp.jp,ProxyGFW

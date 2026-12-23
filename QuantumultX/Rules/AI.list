@@ -1,5 +1,5 @@
 # 规则名称: AI
-# 规则统计: 60
+# 规则统计: 61
 
 HOST,ai.google.dev,AI
 HOST,aicode.googleapis.com,AI
@@ -16,6 +16,7 @@ HOST,cloud.zed.dev,AI
 HOST,daily-cloudcode-pa.googleapis.com,AI
 HOST,daily-cloudcode-pa.sandbox.googleapis.com,AI
 HOST,gateway.ai.cloudflare.com,AI
+HOST,geminiweb-pa.clients6.google.com,AI
 HOST,jules.google.com,AI
 HOST,openrouter.ai,AI
 HOST,robinfrontend-pa.googleapis.com,AI

@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4788
+# 规则统计: 4789
 
 HOST,0x0.st,CDN
 HOST,3dna.nationbuilder.com,CDN
@@ -634,6 +634,7 @@ HOST,cdn.cloudcraft.co,CDN
 HOST,cdn.cmcmarkets.com,CDN
 HOST,cdn.cms-twdigitalassets.com,CDN
 HOST,cdn.cnn.com,CDN
+HOST,cdn.cnstrc.com,CDN
 HOST,cdn.cnx-software.com,CDN
 HOST,cdn.codeblackbelt.com,CDN
 HOST,cdn.comparitech.com,CDN

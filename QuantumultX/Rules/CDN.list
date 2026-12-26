@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4789
+# 规则统计: 4792
 
 HOST,0x0.st,CDN
 HOST,3dna.nationbuilder.com,CDN
@@ -165,6 +165,7 @@ HOST,assets.cloudpilot.ai,CDN
 HOST,assets.cmcmarkets.com,CDN
 HOST,assets.codeguru.com,CDN
 HOST,assets.codepen.io,CDN
+HOST,assets.coderabbit.ai,CDN
 HOST,assets.coinbase.com,CDN
 HOST,assets.coingecko.com,CDN
 HOST,assets.context.ly,CDN
@@ -2176,6 +2177,7 @@ HOST,media.infosec.exchange,CDN
 HOST,media.inhumanity.com,CDN
 HOST,media.invisioncic.com,CDN
 HOST,media.istockphoto.com,CDN
+HOST,media.jewelfeed.com,CDN
 HOST,media.karousell.com,CDN
 HOST,media.kit.com,CDN
 HOST,media.lantern.io,CDN
@@ -3808,6 +3810,7 @@ HOST-SUFFIX,edgeone.app,CDN
 HOST-SUFFIX,edgestorewebcdn.azureedge.net,CDN
 HOST-SUFFIX,eggjs.org,CDN
 HOST-SUFFIX,ehgt.org,CDN
+HOST-SUFFIX,elfsightcdn.com,CDN
 HOST-SUFFIX,els-cdn.com,CDN
 HOST-SUFFIX,embedgram.com,CDN
 HOST-SUFFIX,emotivecdn.io,CDN

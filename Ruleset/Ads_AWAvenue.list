@@ -33,6 +33,7 @@ DOMAIN-SUFFIX,ad.iot.360.cn
 DOMAIN-SUFFIX,ad.jia.360.cn
 DOMAIN-SUFFIX,ad.life.360.cn
 DOMAIN-SUFFIX,ad.maoyan.com
+DOMAIN-SUFFIX,ad.nbxskeji.com
 DOMAIN-SUFFIX,ad.partner.gifshow.com
 DOMAIN-SUFFIX,ad.player.baidu.com
 DOMAIN-SUFFIX,ad.qingting.fm
@@ -297,10 +298,12 @@ DOMAIN-SUFFIX,business-api.tiktok.com
 DOMAIN-SUFFIX,c.bidtoolads.com
 DOMAIN-SUFFIX,c.etoolads.cn
 DOMAIN-SUFFIX,c.evidon.com
+DOMAIN-SUFFIX,c.gdt.qq.com
 DOMAIN-SUFFIX,c.gj.qq.com
 DOMAIN-SUFFIX,c.kuaiduizuoye.com
 DOMAIN-SUFFIX,c.sayhi.360.cn
 DOMAIN-SUFFIX,c2.gdt.qq.com
+DOMAIN-SUFFIX,c3.gdt.qq.com
 DOMAIN-SUFFIX,canvas-cdn.gdt.qq.com
 DOMAIN-SUFFIX,catalog.fjwhcbsh.com
 DOMAIN-SUFFIX,cbjs.baidu.com
@@ -700,6 +703,7 @@ DOMAIN-SUFFIX,qzs.gdtimg.com
 DOMAIN-SUFFIX,recmd-cmp.hismarttv.com
 DOMAIN-SUFFIX,recommend-drcn.hms.dbankcloud.cn
 DOMAIN-SUFFIX,report.dxunion.cn
+DOMAIN-SUFFIX,report.shunchangzhixing.com
 DOMAIN-SUFFIX,report.tencentmusic.com
 DOMAIN-SUFFIX,report.tv.kohesport.qq.com
 DOMAIN-SUFFIX,res.hubcloud.com.cn
@@ -731,6 +735,7 @@ DOMAIN-SUFFIX,samsungads.com
 DOMAIN-SUFFIX,saxysec.com
 DOMAIN-SUFFIX,scs.openspeech.cn
 DOMAIN-SUFFIX,sdk-ab-config.qquanquan.com
+DOMAIN-SUFFIX,sdk-adx.shanghailingye.cn
 DOMAIN-SUFFIX,sdk-cache.video.ptqy.gitv.tv
 DOMAIN-SUFFIX,sdk-track.66mobi.com
 DOMAIN-SUFFIX,sdk.1rtb.net
@@ -754,6 +759,7 @@ DOMAIN-SUFFIX,sdkconfig.ad.intl.xiaomi.com
 DOMAIN-SUFFIX,sdkconfig.ad.xiaomi.com
 DOMAIN-SUFFIX,sdkconfig.play.aiseet.atianqi.com
 DOMAIN-SUFFIX,sdkconfig.video.qq.com
+DOMAIN-SUFFIX,sdkg.fancyapi.com
 DOMAIN-SUFFIX,sdklog.zhangyuyidong.cn
 DOMAIN-SUFFIX,sdkoptedge.chinanetcenter.com
 DOMAIN-SUFFIX,sdkreport.e.qq.com
@@ -771,6 +777,7 @@ DOMAIN-SUFFIX,service.changhong.upgrade2.huan.tv
 DOMAIN-SUFFIX,service.vmos.cn
 DOMAIN-SUFFIX,sf16-static.i18n-pglstatp.com
 DOMAIN-SUFFIX,sf3-fe-tos.pglstatp-toutiao.com
+DOMAIN-SUFFIX,sf6-fe-tos.pglstatp-toutiao.com
 DOMAIN-SUFFIX,shihuo-new.log.shihuocdn.cn
 DOMAIN-SUFFIX,shihuo.log.shihuocdn.cn
 DOMAIN-SUFFIX,shouji.sogou.com
@@ -791,6 +798,7 @@ DOMAIN-SUFFIX,stat.dongqiudi.com
 DOMAIN-SUFFIX,stat.y.qq.com
 DOMAIN-SUFFIX,static-s.iqiyi.com
 DOMAIN-SUFFIX,static.ads-twitter.com
+DOMAIN-SUFFIX,static.fancyapi.com
 DOMAIN-SUFFIX,statichf.shihuocdn.cn
 DOMAIN-SUFFIX,statics.woozooo.com
 DOMAIN-SUFFIX,stats.wp.com
@@ -831,6 +839,7 @@ DOMAIN-SUFFIX,tj.b.qq.com
 DOMAIN-SUFFIX,tj.video.qq.com
 DOMAIN-SUFFIX,tk.anythinktech.com
 DOMAIN-SUFFIX,tk.statisticslinks.com
+DOMAIN-SUFFIX,tm.sigmob.cn
 DOMAIN-SUFFIX,tmead.y.qq.com
 DOMAIN-SUFFIX,tmeadcomm.y.qq.com
 DOMAIN-SUFFIX,tmfmazu-wangka.m.qq.com
@@ -867,6 +876,7 @@ DOMAIN-SUFFIX,tracker.gitee.com
 DOMAIN-SUFFIX,tracking-adnet.vivo.com.cn
 DOMAIN-SUFFIX,tracking.miui.com
 DOMAIN-SUFFIX,tracking.rus.miui.com
+DOMAIN-SUFFIX,tstatic.66mobi.com
 DOMAIN-SUFFIX,tuiguang.meitu.com
 DOMAIN-SUFFIX,tvapp.hpplay.cn
 DOMAIN-SUFFIX,tvuser-ch.cedock.com
@@ -883,6 +893,7 @@ DOMAIN-SUFFIX,udcm.yahoo.com
 DOMAIN-SUFFIX,uedas.qidian.com
 DOMAIN-SUFFIX,uhabo.com
 DOMAIN-SUFFIX,ulog-sdk.gifshow.com
+DOMAIN-SUFFIX,ulog-sdk.ksapisrv.com
 DOMAIN-SUFFIX,ulogjs.gifshow.com
 DOMAIN-SUFFIX,ulogs.umeng.com
 DOMAIN-SUFFIX,ulogs.umengcloud.com
@@ -891,6 +902,7 @@ DOMAIN-SUFFIX,umengjmacs.m.taobao.com
 DOMAIN-SUFFIX,umini.shujupie.com
 DOMAIN-SUFFIX,union-mlog.bigda.com
 DOMAIN-SUFFIX,union-record.oss-cn-zhangjiakou.aliyuncs.com
+DOMAIN-SUFFIX,union.eff.qq.com
 DOMAIN-SUFFIX,unityads.unity3d.com
 DOMAIN-SUFFIX,upc.zztfly.com
 DOMAIN-SUFFIX,update.avlyun.sec.miui.com
@@ -904,6 +916,7 @@ DOMAIN-SUFFIX,utoken.umeng.com
 DOMAIN-SUFFIX,v.110route.cn
 DOMAIN-SUFFIX,v.adintl.cn
 DOMAIN-SUFFIX,v.adx.hubcloud.com.cn
+DOMAIN-SUFFIX,v.gdt.qq.com
 DOMAIN-SUFFIX,v1-ad.video.yximgs.com
 DOMAIN-SUFFIX,v2-ad.video.yximgs.com
 DOMAIN-SUFFIX,v2-api-channel-launcher.hismarttv.com
@@ -912,6 +925,7 @@ DOMAIN-SUFFIX,v2.reachmax.cn
 DOMAIN-SUFFIX,v2mi.gdt.qq.com
 DOMAIN-SUFFIX,v3-ad.video.yximgs.com
 DOMAIN-SUFFIX,v3.gdt.qq.com
+DOMAIN-SUFFIX,v3mi.gdt.qq.com
 DOMAIN-SUFFIX,vd6.l.qq.com
 DOMAIN-SUFFIX,vi.l.qq.com
 DOMAIN-SUFFIX,video-ad.sm.cn

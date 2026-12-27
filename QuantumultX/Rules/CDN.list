@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4792
+# 规则统计: 4796
 
 HOST,0x0.st,CDN
 HOST,3dna.nationbuilder.com,CDN
@@ -770,6 +770,7 @@ HOST,cdn.javmiku.com,CDN
 HOST,cdn.jetboost.io,CDN
 HOST,cdn.jetphotos.com,CDN
 HOST,cdn.jitbit.com,CDN
+HOST,cdn.jjdsn.site,CDN
 HOST,cdn.joincommunity.xyz,CDN
 HOST,cdn.joinhoney.com,CDN
 HOST,cdn.jolipage.co,CDN
@@ -1864,6 +1865,7 @@ HOST,img.fortawesome.com,CDN
 HOST,img.freepik.com,CDN
 HOST,img.fzf404.art,CDN
 HOST,img.gs,CDN
+HOST,img.gurenla.com,CDN
 HOST,img.hellofresh.com,CDN
 HOST,img.helpnetsecurity.com,CDN
 HOST,img.hentaihaven.xxx,CDN
@@ -3470,6 +3472,7 @@ HOST,www.gstatic.com,CDN
 HOST,www.pngmart.com,CDN
 HOST,www.tbstat.com,CDN
 HOST,www.typescriptlang.org,CDN
+HOST,wwwfile.realtek.com,CDN
 HOST,wwwimages2.adobe.com,CDN
 HOST,ximage.c-spanvideo.org,CDN
 HOST,xpaywalletcdn.azureedge.net,CDN
@@ -3582,6 +3585,7 @@ HOST-SUFFIX,bestjavcdn.com,CDN
 HOST-SUFFIX,betterstackcdn.com,CDN
 HOST-SUFFIX,bftuvip.com,CDN
 HOST-SUFFIX,bfzypic.com,CDN
+HOST-SUFFIX,bgbstatic.com,CDN
 HOST-SUFFIX,bgstatic.com,CDN
 HOST-SUFFIX,biccam.com,CDN
 HOST-SUFFIX,bigcdn.cc,CDN

@@ -1,11 +1,13 @@
 # 规则名称: ChinaDomain
-# 规则统计: 883
+# 规则统计: 928
 
 HOST,acg.tv,ChinaDomain
 HOST,app.jianguoyun.com,ChinaDomain
 HOST,app.viayoo.com,ChinaDomain
 HOST,assets1.xboxlive.cn,ChinaDomain
 HOST,assets2.xboxlive.cn,ChinaDomain
+HOST,autopatchcn.bhsr.com,ChinaDomain
+HOST,autopatchcn.juequling.com,ChinaDomain
 HOST,b23.tv,ChinaDomain
 HOST,cdnstatic.tencentcs.com,ChinaDomain
 HOST,challenges.cloudflare-cn.com,ChinaDomain
@@ -21,6 +23,7 @@ HOST,i.dell.com,ChinaDomain
 HOST,kms.03k.org,ChinaDomain
 HOST,lv.queniujq.cn,ChinaDomain
 HOST,media.cdn.queniuqe.com,ChinaDomain
+HOST,mirrors.huaweicloud.com,ChinaDomain
 HOST,ocsp.globalsign.com,ChinaDomain
 HOST,ocsp2.globalsign.com,ChinaDomain
 HOST,res.viayoo.com,ChinaDomain
@@ -40,6 +43,8 @@ HOST-SUFFIX,115cdn.net,ChinaDomain
 HOST-SUFFIX,115img.com,ChinaDomain
 HOST-SUFFIX,12306.cn,ChinaDomain
 HOST-SUFFIX,12306.com,ChinaDomain
+HOST-SUFFIX,123684.com,ChinaDomain
+HOST-SUFFIX,123865.com,ChinaDomain
 HOST-SUFFIX,123pan.com,ChinaDomain
 HOST-SUFFIX,126.com,ChinaDomain
 HOST-SUFFIX,126.net,ChinaDomain
@@ -111,6 +116,7 @@ HOST-SUFFIX,abchina.com,ChinaDomain
 HOST-SUFFIX,ac.cn,ChinaDomain
 HOST-SUFFIX,acfun.cn,ChinaDomain
 HOST-SUFFIX,acgvideo.com,ChinaDomain
+HOST-SUFFIX,adcdownload.apple.com,ChinaDomain
 HOST-SUFFIX,addlink.cn,ChinaDomain
 HOST-SUFFIX,aicdn.com,ChinaDomain
 HOST-SUFFIX,aicoinstorge.com,ChinaDomain
@@ -143,11 +149,16 @@ HOST-SUFFIX,aliyun.com,ChinaDomain
 HOST-SUFFIX,aliyuncs.com,ChinaDomain
 HOST-SUFFIX,aliyundrive.com,ChinaDomain
 HOST-SUFFIX,aliyundrive.net,ChinaDomain
+HOST-SUFFIX,allawnfs.com,ChinaDomain
+HOST-SUFFIX,allawnofs.com,ChinaDomain
 HOST-SUFFIX,amap.com,ChinaDomain
 HOST-SUFFIX,amemv.com,ChinaDomain
 HOST-SUFFIX,anjuke.com,ChinaDomain
 HOST-SUFFIX,anticheatexpert.com,ChinaDomain
 HOST-SUFFIX,antpcdn.com,ChinaDomain
+HOST-SUFFIX,aod.itunes.apple.com,ChinaDomain
+HOST-SUFFIX,appldnld.apple.com,ChinaDomain
+HOST-SUFFIX,appldnld.g.aaplimg.com,ChinaDomain
 HOST-SUFFIX,appsimg.com,ChinaDomain
 HOST-SUFFIX,aqara.cn,ChinaDomain
 HOST-SUFFIX,assets.msn.cn,ChinaDomain
@@ -155,6 +166,7 @@ HOST-SUFFIX,authing.cn,ChinaDomain
 HOST-SUFFIX,authing.co,ChinaDomain
 HOST-SUFFIX,autonavi.com,ChinaDomain
 HOST-SUFFIX,awtmt.com,ChinaDomain
+HOST-SUFFIX,b.c2r.ts.cdn.office.net,ChinaDomain
 HOST-SUFFIX,baidu.cn,ChinaDomain
 HOST-SUFFIX,baidu.com,ChinaDomain
 HOST-SUFFIX,baidubce.com,ChinaDomain
@@ -227,6 +239,9 @@ HOST-SUFFIX,cctvpic.com,ChinaDomain
 HOST-SUFFIX,cdn-go.cn,ChinaDomain
 HOST-SUFFIX,cdngslb.com,ChinaDomain
 HOST-SUFFIX,cdnjtzy.com,ChinaDomain
+HOST-SUFFIX,cds-cdn.v.aaplimg.com,ChinaDomain
+HOST-SUFFIX,cds.apple.com,ChinaDomain
+HOST-SUFFIX,cdsassets.apple.com,ChinaDomain
 HOST-SUFFIX,changyan.com,ChinaDomain
 HOST-SUFFIX,chaoxing.com,ChinaDomain
 HOST-SUFFIX,chaoxingv.com,ChinaDomain
@@ -286,12 +301,15 @@ HOST-SUFFIX,dbank.com,ChinaDomain
 HOST-SUFFIX,dbankcdn.cn,ChinaDomain
 HOST-SUFFIX,dbankcdn.com,ChinaDomain
 HOST-SUFFIX,dbankcloud.com,ChinaDomain
+HOST-SUFFIX,dbankedge.cn,ChinaDomain
+HOST-SUFFIX,dbankedge.net,ChinaDomain
 HOST-SUFFIX,dcarapi.com,ChinaDomain
 HOST-SUFFIX,dcarimg.com,ChinaDomain
 HOST-SUFFIX,dcarlive.com,ChinaDomain
 HOST-SUFFIX,dcarstatic.com,ChinaDomain
 HOST-SUFFIX,dcarvod.com,ChinaDomain
 HOST-SUFFIX,dcloud.io,ChinaDomain
+HOST-SUFFIX,devstreaming-cdn.apple.com,ChinaDomain
 HOST-SUFFIX,dewu.com,ChinaDomain
 HOST-SUFFIX,dfcfw.com,ChinaDomain
 HOST-SUFFIX,dianping.com,ChinaDomain
@@ -335,6 +353,12 @@ HOST-SUFFIX,douyucdn.cn,ChinaDomain
 HOST-SUFFIX,douyucdn2.cn,ChinaDomain
 HOST-SUFFIX,douyuscdn.com,ChinaDomain
 HOST-SUFFIX,douyutv.com,ChinaDomain
+HOST-SUFFIX,download.developer.apple.com,ChinaDomain
+HOST-SUFFIX,download.parallels.cn,ChinaDomain
+HOST-SUFFIX,download.prss.microsoft.com,ChinaDomain
+HOST-SUFFIX,download.visualstudio.microsoft.com,ChinaDomain
+HOST-SUFFIX,download.windowsupdate.com,ChinaDomain
+HOST-SUFFIX,downloads.prss.microsoft.com,ChinaDomain
 HOST-SUFFIX,dpfile.com,ChinaDomain
 HOST-SUFFIX,duapp.com,ChinaDomain
 HOST-SUFFIX,duba.net,ChinaDomain
@@ -354,6 +378,7 @@ HOST-SUFFIX,elseviercdn.cn,ChinaDomain
 HOST-SUFFIX,email.cn,ChinaDomain
 HOST-SUFFIX,etao.com,ChinaDomain
 HOST-SUFFIX,eudic.net,ChinaDomain
+HOST-SUFFIX,f.c2r.ts.cdn.office.net,ChinaDomain
 HOST-SUFFIX,fang.com,ChinaDomain
 HOST-SUFFIX,feelgood.cn,ChinaDomain
 HOST-SUFFIX,feiliao.com,ChinaDomain
@@ -439,6 +464,8 @@ HOST-SUFFIX,hwccpc.com,ChinaDomain
 HOST-SUFFIX,hwht.com,ChinaDomain
 HOST-SUFFIX,hwtrip.com,ChinaDomain
 HOST-SUFFIX,hwwt8.com,ChinaDomain
+HOST-SUFFIX,hycdn.cn,ChinaDomain
+HOST-SUFFIX,hycdn.com,ChinaDomain
 HOST-SUFFIX,i4.cn,ChinaDomain
 HOST-SUFFIX,ialicdn.com,ChinaDomain
 HOST-SUFFIX,ibreader.com,ChinaDomain
@@ -455,6 +482,8 @@ HOST-SUFFIX,ifeng.com,ChinaDomain
 HOST-SUFFIX,ifengimg.com,ChinaDomain
 HOST-SUFFIX,igamecj.com,ChinaDomain
 HOST-SUFFIX,infoq.cn,ChinaDomain
+HOST-SUFFIX,iosapps.itunes.apple.com,ChinaDomain
+HOST-SUFFIX,iosapps.itunes.g.aaplimg.com,ChinaDomain
 HOST-SUFFIX,ip138.com,ChinaDomain
 HOST-SUFFIX,ipanda.cn,ChinaDomain
 HOST-SUFFIX,ipanda.com,ChinaDomain
@@ -544,7 +573,9 @@ HOST-SUFFIX,meitustat.com,ChinaDomain
 HOST-SUFFIX,meixincdn.com,ChinaDomain
 HOST-SUFFIX,meizu.cn,ChinaDomain
 HOST-SUFFIX,meizu.com,ChinaDomain
+HOST-SUFFIX,mesu.apple.com,ChinaDomain
 HOST-SUFFIX,mgtv.com,ChinaDomain
+HOST-SUFFIX,mhystatic.com,ChinaDomain
 HOST-SUFFIX,mi-fds.com,ChinaDomain
 HOST-SUFFIX,mi-idc.com,ChinaDomain
 HOST-SUFFIX,mi-img.com,ChinaDomain
@@ -569,6 +600,7 @@ HOST-SUFFIX,mrw.so,ChinaDomain
 HOST-SUFFIX,msstatic.com,ChinaDomain
 HOST-SUFFIX,mtyun.com,ChinaDomain
 HOST-SUFFIX,mubu.com,ChinaDomain
+HOST-SUFFIX,mvod.itunes.apple.com,ChinaDomain
 HOST-SUFFIX,mxhichina.com,ChinaDomain
 HOST-SUFFIX,myalicdn.com,ChinaDomain
 HOST-SUFFIX,myapp.com,ChinaDomain
@@ -585,6 +617,7 @@ HOST-SUFFIX,netease.com,ChinaDomain
 HOST-SUFFIX,netease.im,ChinaDomain
 HOST-SUFFIX,netstatic.net,ChinaDomain
 HOST-SUFFIX,news.cn,ChinaDomain
+HOST-SUFFIX,nexitech.cn,ChinaDomain
 HOST-SUFFIX,nga.cn,ChinaDomain
 HOST-SUFFIX,ngabbs.com,ChinaDomain
 HOST-SUFFIX,niu.com,ChinaDomain
@@ -594,6 +627,8 @@ HOST-SUFFIX,npmmirror.com,ChinaDomain
 HOST-SUFFIX,nubia.cn,ChinaDomain
 HOST-SUFFIX,nubia.com,ChinaDomain
 HOST-SUFFIX,oceanengine.com,ChinaDomain
+HOST-SUFFIX,officecdn.microsoft.com,ChinaDomain
+HOST-SUFFIX,officecdnmac.microsoft.com,ChinaDomain
 HOST-SUFFIX,officewebapps.cn,ChinaDomain
 HOST-SUFFIX,okr.com,ChinaDomain
 HOST-SUFFIX,oneplus.cn,ChinaDomain
@@ -612,8 +647,11 @@ HOST-SUFFIX,oray.com,ChinaDomain
 HOST-SUFFIX,oray.net,ChinaDomain
 HOST-SUFFIX,orayimg.com,ChinaDomain
 HOST-SUFFIX,org.cn,ChinaDomain
+HOST-SUFFIX,oscdn.apple.com,ChinaDomain
 HOST-SUFFIX,oschina.net,ChinaDomain
 HOST-SUFFIX,osgeo.cn,ChinaDomain
+HOST-SUFFIX,osxapps.itunes.apple.com,ChinaDomain
+HOST-SUFFIX,osxapps.itunes.g.aaplimg.com,ChinaDomain
 HOST-SUFFIX,ourdvs.com,ChinaDomain
 HOST-SUFFIX,outlook.cn,ChinaDomain
 HOST-SUFFIX,pchome.net,ChinaDomain
@@ -729,8 +767,13 @@ HOST-SUFFIX,steam.clngaa.com,ChinaDomain
 HOST-SUFFIX,steam.ksyna.com,ChinaDomain
 HOST-SUFFIX,steamchina.com,ChinaDomain
 HOST-SUFFIX,steamserver.net,ChinaDomain
+HOST-SUFFIX,storeedge.microsoft.com,ChinaDomain
+HOST-SUFFIX,streamingaudio.itunes.apple.com,ChinaDomain
 HOST-SUFFIX,suning.cn,ChinaDomain
 HOST-SUFFIX,suning.com,ChinaDomain
+HOST-SUFFIX,swcdn.apple.com,ChinaDomain
+HOST-SUFFIX,swcdn.g.aaplimg.com,ChinaDomain
+HOST-SUFFIX,swdist.apple.com,ChinaDomain
 HOST-SUFFIX,szbdyd.com,ChinaDomain
 HOST-SUFFIX,t.cn,ChinaDomain
 HOST-SUFFIX,t3go.cn,ChinaDomain
@@ -776,6 +819,8 @@ HOST-SUFFIX,udesk.cn,ChinaDomain
 HOST-SUFFIX,udqqimg.com,ChinaDomain
 HOST-SUFFIX,unionpay.com,ChinaDomain
 HOST-SUFFIX,upaiyun.com,ChinaDomain
+HOST-SUFFIX,updates-http.cdn-apple.com,ChinaDomain
+HOST-SUFFIX,updates.cdn-apple.com,ChinaDomain
 HOST-SUFFIX,upyun.com,ChinaDomain
 HOST-SUFFIX,v-56.com,ChinaDomain
 HOST-SUFFIX,variflight.com,ChinaDomain

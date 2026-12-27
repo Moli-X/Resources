@@ -1,0 +1,18 @@
+payload:
+  - DOMAIN,apps.microsoft.com
+  - DOMAIN,img-prod-cms-rt-microsoft-com.akamaized.net
+  - DOMAIN,licensing.mp.microsoft.com
+  - DOMAIN,livetileedge.dsx.mp.microsoft.com
+  - DOMAIN,manage.devcenter.microsoft.com
+  - DOMAIN,purchase.md.mp.microsoft.com
+  - DOMAIN,store-images.microsoft.com
+  - DOMAIN,store.microsoft.com
+  - DOMAIN,storecatalogrevocation.storequality.microsoft.com
+  - DOMAIN,storecorefulfillment.download.prss.microsoft.com
+  - DOMAIN,storeedge.microsoft.com
+  - DOMAIN-SUFFIX,displaycatalog.mp.microsoft.com
+  - DOMAIN-SUFFIX,microsoftstore.com
+  - DOMAIN-SUFFIX,microsoftstore.com.cn
+  - DOMAIN-SUFFIX,microsoftstore.com.hk
+  - DOMAIN-SUFFIX,onestore.ms
+  - DOMAIN-SUFFIX,storeedgefd.dsx.mp.microsoft.com

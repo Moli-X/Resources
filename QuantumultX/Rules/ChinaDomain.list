@@ -1,7 +1,8 @@
 # 规则名称: ChinaDomain
-# 规则统计: 928
+# 规则统计: 933
 
 HOST,acg.tv,ChinaDomain
+HOST,api.deepseek.com,ChinaDomain
 HOST,app.jianguoyun.com,ChinaDomain
 HOST,app.viayoo.com,ChinaDomain
 HOST,assets1.xboxlive.cn,ChinaDomain
@@ -451,6 +452,7 @@ HOST-SUFFIX,huanqiucdn.cn,ChinaDomain
 HOST-SUFFIX,huawei.cn,ChinaDomain
 HOST-SUFFIX,huawei.com,ChinaDomain
 HOST-SUFFIX,huaweistatic.com,ChinaDomain
+HOST-SUFFIX,huazhu.com,ChinaDomain
 HOST-SUFFIX,huolala.cn,ChinaDomain
 HOST-SUFFIX,huoshan.com,ChinaDomain
 HOST-SUFFIX,huoshanstatic.com,ChinaDomain
@@ -462,10 +464,12 @@ HOST-SUFFIX,huya.com,ChinaDomain
 HOST-SUFFIX,hwccpc.cn,ChinaDomain
 HOST-SUFFIX,hwccpc.com,ChinaDomain
 HOST-SUFFIX,hwht.com,ChinaDomain
+HOST-SUFFIX,hworld.com,ChinaDomain
 HOST-SUFFIX,hwtrip.com,ChinaDomain
 HOST-SUFFIX,hwwt8.com,ChinaDomain
 HOST-SUFFIX,hycdn.cn,ChinaDomain
 HOST-SUFFIX,hycdn.com,ChinaDomain
+HOST-SUFFIX,hypergryph.com,ChinaDomain
 HOST-SUFFIX,i4.cn,ChinaDomain
 HOST-SUFFIX,ialicdn.com,ChinaDomain
 HOST-SUFFIX,ibreader.com,ChinaDomain
@@ -729,6 +733,7 @@ HOST-SUFFIX,sandai.net,ChinaDomain
 HOST-SUFFIX,sankuai.com,ChinaDomain
 HOST-SUFFIX,saxyit.com,ChinaDomain
 HOST-SUFFIX,segmentfault.com,ChinaDomain
+HOST-SUFFIX,servicewechat.com,ChinaDomain
 HOST-SUFFIX,sevencdn.com,ChinaDomain
 HOST-SUFFIX,shangri-la.com,ChinaDomain
 HOST-SUFFIX,sharepoint.cn,ChinaDomain

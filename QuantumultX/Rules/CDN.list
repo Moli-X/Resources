@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4796
+# 规则统计: 4797
 
 HOST,0x0.st,CDN
 HOST,3dna.nationbuilder.com,CDN
@@ -3388,6 +3388,7 @@ HOST,wac-cdn.atlassian.com,CDN
 HOST,waitlisted.co,CDN
 HOST,wall-ui-cdn.p.aws.economist.com,CDN
 HOST,wandi-6402.kxcdn.com,CDN
+HOST,watch.tableplus.com,CDN
 HOST,wcpstatic.microsoft.com,CDN
 HOST,wctour-images.worldchess.com,CDN
 HOST,weather.istatmenus.app,CDN

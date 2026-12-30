@@ -1,5 +1,5 @@
 # 规则名称: Ads_AWAvenue
-# 规则统计: 1009
+# 规则统计: 1020
 
 HOST-SUFFIX,1500020991.vodplayer.wxamedia.com,Ads_AWAvenue
 HOST-SUFFIX,1500022744.vodplayer.wxamedia.com,Ads_AWAvenue
@@ -289,6 +289,7 @@ HOST-SUFFIX,bianxian.com,Ads_AWAvenue
 HOST-SUFFIX,bid.shanghailingye.cn,Ads_AWAvenue
 HOST-SUFFIX,bj-td-menta-01-callback.advlion.com,Ads_AWAvenue
 HOST-SUFFIX,bj.ad.track.66mobi.com,Ads_AWAvenue
+HOST-SUFFIX,bjuser.jpush.cn,Ads_AWAvenue
 HOST-SUFFIX,books-analytics-events.apple.com,Ads_AWAvenue
 HOST-SUFFIX,boost-cmp.hismarttv.com,Ads_AWAvenue
 HOST-SUFFIX,bootpreload.uve.weibo.com,Ads_AWAvenue
@@ -324,6 +325,8 @@ HOST-SUFFIX,cdn.hpplay.com.cn,Ads_AWAvenue
 HOST-SUFFIX,cdn.iads.unitychina.cn,Ads_AWAvenue
 HOST-SUFFIX,cdn.liftoff-creatives.io,Ads_AWAvenue
 HOST-SUFFIX,cdn.ynuf.aliapp.org,Ads_AWAvenue
+HOST-SUFFIX,ce3e75d5-ipv6.jpush.cn,Ads_AWAvenue
+HOST-SUFFIX,ce3e75d5.jpush.cn,Ads_AWAvenue
 HOST-SUFFIX,cfg.imtt.qq.com,Ads_AWAvenue
 HOST-SUFFIX,chat1.jd.com,Ads_AWAvenue
 HOST-SUFFIX,cheka.biz.weibo.com,Ads_AWAvenue
@@ -350,6 +353,7 @@ HOST-SUFFIX,commercial.shouji.360.cn,Ads_AWAvenue
 HOST-SUFFIX,conf.hpplay.cn,Ads_AWAvenue
 HOST-SUFFIX,config.chsmarttv.com,Ads_AWAvenue
 HOST-SUFFIX,config.inmobi.com,Ads_AWAvenue
+HOST-SUFFIX,config.jpush.cn,Ads_AWAvenue
 HOST-SUFFIX,config.unityads.unity3d.com,Ads_AWAvenue
 HOST-SUFFIX,cpc-service-square.aiclk.com,Ads_AWAvenue
 HOST-SUFFIX,cpro.baidustatic.com,Ads_AWAvenue
@@ -481,6 +485,7 @@ HOST-SUFFIX,ifacelog.iqiyi.com,Ads_AWAvenue
 HOST-SUFFIX,ifs.tanx.com,Ads_AWAvenue
 HOST-SUFFIX,ii.gdt.qq.com,Ads_AWAvenue
 HOST-SUFFIX,im-x.jd.com,Ads_AWAvenue
+HOST-SUFFIX,im64.jpush.cn,Ads_AWAvenue
 HOST-SUFFIX,image-ad.sm.cn,Ads_AWAvenue
 HOST-SUFFIX,image.hpplay.cn,Ads_AWAvenue
 HOST-SUFFIX,images.outbrainimg.com,Ads_AWAvenue
@@ -504,9 +509,7 @@ HOST-SUFFIX,irc.qubiankeji.com,Ads_AWAvenue
 HOST-SUFFIX,ixav-cse.avlyun.com,Ads_AWAvenue
 HOST-SUFFIX,iyfbodn.com,Ads_AWAvenue
 HOST-SUFFIX,janapi.jd.com,Ads_AWAvenue
-HOST-SUFFIX,jiguang.cn,Ads_AWAvenue
 HOST-SUFFIX,jp.ad.gameley.com,Ads_AWAvenue
-HOST-SUFFIX,jpush.cn,Ads_AWAvenue
 HOST-SUFFIX,jpush.html5.qq.com,Ads_AWAvenue
 HOST-SUFFIX,jpush.io,Ads_AWAvenue
 HOST-SUFFIX,jswebcollects.kugou.com,Ads_AWAvenue
@@ -735,6 +738,7 @@ HOST-SUFFIX,rt.applvn.com,Ads_AWAvenue
 HOST-SUFFIX,rtb.adxsenmeng.com,Ads_AWAvenue
 HOST-SUFFIX,rtb.voiceads.cn,Ads_AWAvenue
 HOST-SUFFIX,s.amazon-adsystem.com,Ads_AWAvenue
+HOST-SUFFIX,s.jpush.cn,Ads_AWAvenue
 HOST-SUFFIX,s1.cdn-sg.advlion.com,Ads_AWAvenue
 HOST-SUFFIX,s8t.teads.tv,Ads_AWAvenue
 HOST-SUFFIX,saad.ms.zhangyue.net,Ads_AWAvenue
@@ -798,6 +802,7 @@ HOST-SUFFIX,shihuo-new.log.shihuocdn.cn,Ads_AWAvenue
 HOST-SUFFIX,shihuo.log.shihuocdn.cn,Ads_AWAvenue
 HOST-SUFFIX,shouji.sogou.com,Ads_AWAvenue
 HOST-SUFFIX,sigmob.com,Ads_AWAvenue
+HOST-SUFFIX,sis-ipv6.jpush.cn,Ads_AWAvenue
 HOST-SUFFIX,skdisplay.jd.com,Ads_AWAvenue
 HOST-SUFFIX,sl.hpplay.cn,Ads_AWAvenue
 HOST-SUFFIX,slb-p2p.vcloud.ks-live.com,Ads_AWAvenue
@@ -808,6 +813,8 @@ HOST-SUFFIX,sms.ads.oppomobile.com,Ads_AWAvenue
 HOST-SUFFIX,sngmta.qq.com,Ads_AWAvenue
 HOST-SUFFIX,snowflake.qq.com,Ads_AWAvenue
 HOST-SUFFIX,ssapi.anythinktech.com,Ads_AWAvenue
+HOST-SUFFIX,ssp-sdk-api.jiguang.cn,Ads_AWAvenue
+HOST-SUFFIX,ssp-sdk-status.jiguang.cn,Ads_AWAvenue
 HOST-SUFFIX,ssp.cloooud.com,Ads_AWAvenue
 HOST-SUFFIX,staging-notify.sec.miui.com,Ads_AWAvenue
 HOST-SUFFIX,stat.dongqiudi.com,Ads_AWAvenue
@@ -817,6 +824,8 @@ HOST-SUFFIX,static.ads-twitter.com,Ads_AWAvenue
 HOST-SUFFIX,static.fancyapi.com,Ads_AWAvenue
 HOST-SUFFIX,statichf.shihuocdn.cn,Ads_AWAvenue
 HOST-SUFFIX,statics.woozooo.com,Ads_AWAvenue
+HOST-SUFFIX,stats-ipv6.jpush.cn,Ads_AWAvenue
+HOST-SUFFIX,stats.jpush.cn,Ads_AWAvenue
 HOST-SUFFIX,stats.wp.com,Ads_AWAvenue
 HOST-SUFFIX,statsigapi.net,Ads_AWAvenue
 HOST-SUFFIX,stg-data.ads.heytapmobi.com,Ads_AWAvenue
@@ -894,6 +903,7 @@ HOST-SUFFIX,tracker.gitee.com,Ads_AWAvenue
 HOST-SUFFIX,tracking-adnet.vivo.com.cn,Ads_AWAvenue
 HOST-SUFFIX,tracking.miui.com,Ads_AWAvenue
 HOST-SUFFIX,tracking.rus.miui.com,Ads_AWAvenue
+HOST-SUFFIX,tsis.jpush.cn,Ads_AWAvenue
 HOST-SUFFIX,tstatic.66mobi.com,Ads_AWAvenue
 HOST-SUFFIX,tuiguang.meitu.com,Ads_AWAvenue
 HOST-SUFFIX,tvapp.hpplay.cn,Ads_AWAvenue
@@ -929,6 +939,7 @@ HOST-SUFFIX,update0.aiclk.com,Ads_AWAvenue
 HOST-SUFFIX,upgrade-update.hismarttv.com,Ads_AWAvenue
 HOST-SUFFIX,uranus.jd.com,Ads_AWAvenue
 HOST-SUFFIX,us.l.qq.com,Ads_AWAvenue
+HOST-SUFFIX,user.jpush.cn,Ads_AWAvenue
 HOST-SUFFIX,usr-api.aiclk.com,Ads_AWAvenue
 HOST-SUFFIX,utoken.umeng.com,Ads_AWAvenue
 HOST-SUFFIX,v.110route.cn,Ads_AWAvenue
